@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+ <title id="title">Aviso de horário da biblioteca</title><desc id="desc">A palavra AVISO em letras grandes. Abaixo, o novo horário da biblioteca: às 13h na quarta-feira.</desc>
+ <rect width="680" height="430" rx="20" fill="#F7F3EB"/>
+ <rect x="22" y="22" width="636" height="386" rx="14" fill="none" stroke="#2B251D" stroke-width="4"/>
+ <g text-anchor="middle" fill="#111013" font-family="Arial,sans-serif">
+  <text x="340" y="147" font-size="90" font-weight="bold">AVISO</text>
+  <text x="340" y="230" font-size="28">A biblioteca abrirá às 13h</text>
+  <text x="340" y="274" font-size="28">na quarta-feira.</text>
+  <text x="340" y="356" font-size="22">Equipe da biblioteca</text>
+ </g>
+</svg>

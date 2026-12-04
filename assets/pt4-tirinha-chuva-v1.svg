@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+ <title id="title">A pressa de Nino</title><desc id="desc">Três quadros: Nino ignora nuvens; gotas caem e ele usa o livro na cabeça; protegido da chuva, observa o livro molhado.</desc>
+ <rect width="960" height="430" fill="#F7F3EB"/>
+ <g fill="none" stroke="#2B251D" stroke-width="3"><rect x="12" y="12" width="304" height="406" rx="12"/><rect x="328" y="12" width="304" height="406" rx="12"/><rect x="644" y="12" width="304" height="406" rx="12"/></g>
+ <g font-family="Arial,sans-serif" font-size="20" fill="#111013">
+  <text x="30" y="46">1. O céu está nublado.</text><text x="346" y="46">2. Começa a chover.</text><text x="662" y="46">3. Nino se protege.</text>
+  <text x="38" y="92">Não vou precisar</text><text x="38" y="120">de guarda-chuva!</text>
+  <text x="391" y="102" font-weight="bold">PLIM, PLOM!</text>
+  <text x="666" y="89">Minha previsão deu</text><text x="666" y="117">uma encharcada!</text>
+ </g>
+ <g fill="#D4BF99" stroke="#2B251D" stroke-width="3">
+  <path d="M45 183 Q35 154 64 150 Q78 121 101 143 Q138 133 143 163 Q167 182 143 194 L57 194 Q44 194 45 183Z"/>
+  <path d="M357 174 Q350 148 378 146 Q397 120 418 143 Q455 136 464 164 Q483 184 461 193 L369 193Z"/>
+ </g>
+ <g stroke="#111013" stroke-width="4" fill="none">
+  <circle cx="177" cy="240" r="25"/><path d="M177 265V333 M177 284L141 304 M177 284L212 304 M177 333L154 379 M177 333L199 379"/>
+  <circle cx="495" cy="263" r="25"/><path d="M495 288V342 M495 304L459 239 M495 304L532 239 M495 342L473 386 M495 342L518 386"/>
+  <circle cx="789" cy="252" r="25"/><path d="M789 277V337 M789 300L836 309 M789 337L770 385 M789 337L812 385 M714 222L785 171L863 222 M726 222H851"/>
+ </g>
+ <g fill="#D4BF99" stroke="#2B251D" stroke-width="3"><path d="M443 230L491 220L545 230V247L491 237L443 247Z"/><path d="M817 307L844 300L874 310V336L844 326L817 333Z"/></g>
+ <g fill="none" stroke="#2B251D" stroke-width="3"><path d="M369 217L364 233 M400 210L395 226 M429 216L424 232 M564 186L559 202 M590 218L585 234 M674 263L669 279 M690 294L685 310 M889 248L884 264 M915 278L910 294"/></g>
+</svg>
