@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="760" viewBox="0 0 840 760" role="img" aria-labelledby="title desc">
+ <title id="title">Conta fictícia de água para leitura</title>
+ <desc id="desc">Sem validade para pagamento. Período novembro de 2026; emissão 1 de dezembro de 2026; vencimento 10 de dezembro de 2026; valor 35 reais; consumo 8 metros cúbicos. Código de barras apenas ilustrativo.</desc>
+ <rect width="840" height="760" rx="24" fill="#F7F3EB"/>
+ <rect x="22" y="22" width="796" height="716" rx="18" fill="white" stroke="#D4BF99" stroke-width="3"/>
+ <g font-family="Arial,sans-serif" fill="#111013">
+  <text x="54" y="86" font-size="36" font-weight="bold">CONTA FICTÍCIA: ÁGUA</text>
+  <text x="54" y="134" font-size="30">Sem validade para pagamento.</text>
+  <path d="M54 162H786" stroke="#D4BF99" stroke-width="3"/>
+  <text x="54" y="222" font-size="36">Período: novembro/2026</text>
+  <text x="54" y="286" font-size="36">Emissão: 01/12/2026</text>
+  <text x="54" y="350" font-size="36" font-weight="bold">Vencimento: 10/12/2026</text>
+  <text x="54" y="414" font-size="36">Valor: R$ 35,00</text>
+  <text x="54" y="478" font-size="36">Consumo: 8 m³</text>
+  <text x="54" y="552" font-size="30">Código de barras ilustrativo</text>
+  <g stroke="#111013" stroke-width="9"><path d="M70 578V642M110 578V642M130 578V642M172 578V642M202 578V642M230 578V642M272 578V642M300 578V642M350 578V642M380 578V642M408 578V642M448 578V642M478 578V642M526 578V642M554 578V642M588 578V642M630 578V642M650 578V642M700 578V642M740 578V642"/></g>
+  <text x="54" y="698" font-size="30">Exemplo autoral, sem cobrança real.</text>
+ </g>
+</svg>
