@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="900" viewBox="0 0 840 900" role="img" aria-labelledby="title desc">
+ <title id="title">Convite fictício para oficina de histórias</title>
+ <desc id="desc">Crie sua história! Uma tarde incrível! Oficina de histórias para crianças e famílias. Sábado, às 14h, entrada gratuita, Centro Cultural das Palavras. Não há evento real.</desc>
+ <rect width="840" height="900" rx="24" fill="#F7F3EB"/>
+ <rect x="24" y="24" width="792" height="852" rx="22" fill="white" stroke="#D4BF99" stroke-width="4"/>
+ <g font-family="Arial,sans-serif" text-anchor="middle" fill="#111013">
+  <text x="420" y="86" font-size="30">CONVITE FICTÍCIO PARA ESTUDO</text>
+  <text x="420" y="164" font-size="56" font-weight="bold">CRIE SUA</text>
+  <text x="420" y="230" font-size="56" font-weight="bold">HISTÓRIA!</text>
+  <text x="420" y="291" font-size="38">Uma tarde incrível!</text>
+  <g transform="translate(242 334)" stroke="#111013" stroke-width="5" fill="#EAD5AD"><path d="M0 0Q88-18 178 20Q268-18 356 0V150Q268 132 178 170Q88 132 0 150Z"/><path d="M178 20V170" fill="none"/><path d="M30 40L140 56M30 76L140 92M216 56L326 40M216 92L326 76" fill="none" stroke-width="3"/></g>
+  <text x="420" y="564" font-size="38" font-weight="bold">Oficina de histórias</text>
+  <text x="420" y="615" font-size="36">Para crianças e famílias</text>
+  <text x="420" y="669" font-size="40" font-weight="bold">SÁBADO, ÀS 14h</text>
+  <text x="420" y="721" font-size="36">Entrada gratuita</text>
+  <text x="420" y="782" font-size="32">Centro Cultural das Palavras</text>
+  <text x="420" y="838" font-size="30">Cartaz autoral, sem evento real.</text>
+ </g>
+</svg>
