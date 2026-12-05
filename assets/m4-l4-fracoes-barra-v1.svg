@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" aria-labelledby="title desc">
+  <title id="title">Uma barra inteira dividida em partes iguais</title>
+  <desc id="desc">Uma barra completa representa 1 unidade. Oito retângulos têm largura de 80 unidades e altura de 90 unidades. Os três primeiros têm X e os demais não. Cor e marca identificam as mesmas partes.</desc>
+  <rect width="780" height="300" rx="20" fill="#F7F3EB"/>
+  <g font-family="system-ui,sans-serif" fill="#111013" text-anchor="middle">
+    <text x="390" y="36" font-size="27" font-weight="700">Uma barra inteira = 1 unidade</text>
+    <text x="390" y="68" font-size="21">As divisões têm a mesma medida</text>
+    <g stroke="#111013" stroke-width="2">
+      <rect data-part="1" data-marked="true" x="70" y="100" width="80" height="90" fill="#D4BF99"/>
+      <rect data-part="2" data-marked="true" x="150" y="100" width="80" height="90" fill="#D4BF99"/>
+      <rect data-part="3" data-marked="true" x="230" y="100" width="80" height="90" fill="#D4BF99"/>
+      <rect data-part="4" data-marked="false" x="310" y="100" width="80" height="90" fill="#F7F3EB"/>
+      <rect data-part="5" data-marked="false" x="390" y="100" width="80" height="90" fill="#F7F3EB"/>
+      <rect data-part="6" data-marked="false" x="470" y="100" width="80" height="90" fill="#F7F3EB"/>
+      <rect data-part="7" data-marked="false" x="550" y="100" width="80" height="90" fill="#F7F3EB"/>
+      <rect data-part="8" data-marked="false" x="630" y="100" width="80" height="90" fill="#F7F3EB"/>
+    </g>
+    <g fill="none" stroke="#111013" stroke-width="5" stroke-linecap="round">
+      <path data-mark-for="1" d="M90 124 L130 166 M130 124 L90 166"/>
+      <path data-mark-for="2" d="M170 124 L210 166 M210 124 L170 166"/>
+      <path data-mark-for="3" d="M250 124 L290 166 M290 124 L250 166"/>
+    </g>
+    <text x="110" y="221" font-size="21">1</text>
+    <text x="190" y="221" font-size="21">2</text>
+    <text x="270" y="221" font-size="21">3</text>
+    <text x="350" y="221" font-size="21">4</text>
+    <text x="430" y="221" font-size="21">5</text>
+    <text x="510" y="221" font-size="21">6</text>
+    <text x="590" y="221" font-size="21">7</text>
+    <text x="670" y="221" font-size="21">8</text>
+    <text x="390" y="268" font-size="21">X identifica as partes marcadas</text>
+  </g>
+</svg>

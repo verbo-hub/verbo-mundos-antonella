@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" role="img" aria-labelledby="array-title array-desc">
+<title id="array-title">Três fileiras de cinco pontos</title>
+<desc id="array-desc">Cada uma das três fileiras horizontais contém cinco pontos. Os mesmos pontos formam cinco colunas de três. Cada ponto representa uma unidade.</desc>
+<rect width="660" height="390" rx="20" fill="#F7F3EB"/>
+<text x="330" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#111013">5 pontos por fileira</text>
+<text x="330" y="372" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#111013">Cada ponto vale 1 unidade</text>
+<g data-row="1" data-count="5">
+<text x="28" y="112" font-family="Arial, sans-serif" font-size="19" fill="#111013">Fileira 1</text>
+<circle data-row="1" data-column="1" cx="195" cy="105" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="1" data-column="2" cx="285" cy="105" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="1" data-column="3" cx="375" cy="105" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="1" data-column="4" cx="465" cy="105" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="1" data-column="5" cx="555" cy="105" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+</g>
+<g data-row="2" data-count="5">
+<text x="28" y="202" font-family="Arial, sans-serif" font-size="19" fill="#111013">Fileira 2</text>
+<circle data-row="2" data-column="1" cx="195" cy="195" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="2" data-column="2" cx="285" cy="195" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="2" data-column="3" cx="375" cy="195" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="2" data-column="4" cx="465" cy="195" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="2" data-column="5" cx="555" cy="195" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+</g>
+<g data-row="3" data-count="5">
+<text x="28" y="292" font-family="Arial, sans-serif" font-size="19" fill="#111013">Fileira 3</text>
+<circle data-row="3" data-column="1" cx="195" cy="285" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="3" data-column="2" cx="285" cy="285" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="3" data-column="3" cx="375" cy="285" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="3" data-column="4" cx="465" cy="285" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+<circle data-row="3" data-column="5" cx="555" cy="285" r="20" fill="#2B251D" stroke="#111013" stroke-width="2"/>
+</g>
+</svg>
