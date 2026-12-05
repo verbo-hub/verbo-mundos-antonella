@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="315" viewBox="0 0 640 315" role="img" aria-labelledby="title desc">
+<title id="title">Tabela fictícia de cartões por caixa e forma</title>
+<desc id="desc">Tabela fictícia de cartões. Colunas: Caixa, Círculos, Triângulos. Caixa A: 2 círculos e 3 triângulos. Caixa B: 4 círculos e 2 triângulos. Cada cartão foi contado uma única vez.</desc>
+<rect width="640" height="315" rx="16" fill="#F7F3EB"/>
+<text x="320" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="normal" fill="#111013">Cartões fictícios: caixa e forma</text>
+<rect data-row="0" data-column="0" x="55" y="65" width="176" height="60" fill="#EAD5AD" stroke="#111013"/>
+<text x="143" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Caixa</text>
+<rect data-row="0" data-column="1" x="231" y="65" width="176" height="60" fill="#EAD5AD" stroke="#111013"/>
+<text x="319" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Círculos</text>
+<rect data-row="0" data-column="2" x="407" y="65" width="176" height="60" fill="#EAD5AD" stroke="#111013"/>
+<text x="495" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Triângulos</text>
+<rect data-row="1" data-column="0" x="55" y="125" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="143" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">A</text>
+<rect data-row="1" data-column="1" x="231" y="125" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="319" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">2</text>
+<rect data-row="1" data-column="2" x="407" y="125" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="495" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">3</text>
+<rect data-row="2" data-column="0" x="55" y="185" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="143" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">B</text>
+<rect data-row="2" data-column="1" x="231" y="185" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="319" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">4</text>
+<rect data-row="2" data-column="2" x="407" y="185" width="176" height="60" fill="#FFFFFF" stroke="#111013"/>
+<text x="495" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">2</text>
+<text x="320" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#111013">Cada cartão pertence a uma caixa e uma forma</text>
+</svg>

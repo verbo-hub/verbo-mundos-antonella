@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Gráfico dos mesmos votos fictícios</title>
+<desc id="desc">Gráfico de colunas de votos fictícios. Eixo vertical começa em zero e tem marcas 0, 2, 4, 6, 8, 10, 12, com espaçamento uniforme. Desenho chega a 6; Leitura a 10; Jogos a 4.</desc>
+<rect width="640" height="420" rx="16" fill="#F7F3EB"/>
+<text x="320" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#111013">Votos fictícios para oficinas</text>
+<text x="66" y="53" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">Votos</text>
+<line data-y-value="0" x1="95" y1="310" x2="590" y2="310" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="316" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">0</text>
+<line data-y-value="2" x1="95" y1="270" x2="590" y2="270" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="276" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">2</text>
+<line data-y-value="4" x1="95" y1="230" x2="590" y2="230" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="236" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">4</text>
+<line data-y-value="6" x1="95" y1="190" x2="590" y2="190" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">6</text>
+<line data-y-value="8" x1="95" y1="150" x2="590" y2="150" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="156" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">8</text>
+<line data-y-value="10" x1="95" y1="110" x2="590" y2="110" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="116" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">10</text>
+<line data-y-value="12" x1="95" y1="70" x2="590" y2="70" stroke="#C1B8A8" stroke-width="1"/>
+<text x="78" y="76" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">12</text>
+<line x1="95" y1="70" x2="95" y2="310" stroke="#111013" stroke-width="2"/>
+<line x1="95" y1="310" x2="590" y2="310" stroke="#111013" stroke-width="3"/>
+<rect data-category="Desenho" data-value="6" x="135" y="190" width="80" height="120" fill="#D4BF99" stroke="#111013" stroke-width="2"/>
+<text x="175" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Desenho</text>
+<rect data-category="Leitura" data-value="10" x="300" y="110" width="80" height="200" fill="#D4BF99" stroke="#111013" stroke-width="2"/>
+<text x="340" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Leitura</text>
+<rect data-category="Jogos" data-value="4" x="465" y="230" width="80" height="80" fill="#D4BF99" stroke="#111013" stroke-width="2"/>
+<text x="505" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="normal" fill="#111013">Jogos</text>
+<text x="342" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="normal" fill="#111013">Oficina</text>
+<text x="320" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#111013">Escala: um intervalo grande = 2 votos</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" role="img" aria-labelledby="title desc">
+<title id="title">Tabela de votos fictícios</title>
+<desc id="desc">Tabela de votos fictícios. Colunas: Oficina e Votos. Desenho: 6 votos. Leitura: 10 votos. Jogos: 4 votos.</desc>
+<rect width="640" height="330" rx="16" fill="#F7F3EB"/>
+<text x="320" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="normal" fill="#111013">Votos fictícios para oficinas</text>
+<rect x="60" y="60" width="520" height="55" fill="#EAD5AD" stroke="#111013"/>
+<line x1="400" y1="60" x2="400" y2="115" stroke="#111013"/>
+<text x="82" y="95" text-anchor="start" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">Oficina</text>
+<text x="490" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">Votos</text>
+<rect x="60" y="115" width="520" height="55" fill="#FFFFFF" stroke="#111013"/>
+<line x1="400" y1="115" x2="400" y2="170" stroke="#111013"/>
+<text x="82" y="150" text-anchor="start" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">Desenho</text>
+<text x="490" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">6</text>
+<rect x="60" y="170" width="520" height="55" fill="#FFFFFF" stroke="#111013"/>
+<line x1="400" y1="170" x2="400" y2="225" stroke="#111013"/>
+<text x="82" y="205" text-anchor="start" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">Leitura</text>
+<text x="490" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">10</text>
+<rect x="60" y="225" width="520" height="55" fill="#FFFFFF" stroke="#111013"/>
+<line x1="400" y1="225" x2="400" y2="280" stroke="#111013"/>
+<text x="82" y="260" text-anchor="start" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">Jogos</text>
+<text x="490" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="normal" fill="#111013">4</text>
+<text x="320" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#111013">Contagem inventada; não informa livros ou vagas livres</text>
+</svg>
